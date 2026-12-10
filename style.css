@@ -196,6 +196,167 @@ h1 {
   font-size: 1rem;
 }
 
+.projects-page {
+  padding-block: 58px 60px;
+}
+
+.projects-intro {
+  margin-bottom: 15px;
+}
+
+.projects-intro h1 {
+  margin: 0 0 20px;
+  font-size: 1.625rem;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.projects-intro p {
+  margin: 0;
+}
+
+.portfolio-project {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+  padding: 10px;
+  margin-bottom: 20px;
+  scroll-margin-top: 20px;
+}
+
+.portfolio-image {
+  display: block;
+  width: 180px;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+}
+
+.portfolio-image-placeholder {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.portfolio-copy {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.portfolio-copy h2,
+.portfolio-copy p {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.portfolio-details {
+  color: var(--muted);
+}
+
+.portfolio-copy .portfolio-year {
+  margin-block: 2px 8px;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.portfolio-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.portfolio-tags li {
+  padding: 1px 5px;
+  background: var(--soft);
+  border-radius: 3px;
+}
+
+.portfolio-subsection {
+  margin-top: 14px;
+}
+
+.portfolio-subsection h3,
+.portfolio-more-content h3 {
+  margin: 0 0 4px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.portfolio-subsection .portfolio-image {
+  margin-top: 10px;
+}
+
+.portfolio-copy .portfolio-note {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.portfolio-more {
+  margin-top: 12px;
+}
+
+.portfolio-more summary {
+  width: fit-content;
+  cursor: pointer;
+  font-size: 0.875rem;
+  text-underline-offset: 0.18em;
+}
+
+.portfolio-more summary:hover {
+  text-decoration: underline;
+}
+
+.portfolio-more summary:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 4px;
+}
+
+.portfolio-more-content {
+  margin-top: 12px;
+}
+
+.portfolio-more-content h3:not(:first-child) {
+  margin-top: 12px;
+}
+
+.all-projects-link {
+  margin: 20px 10px 0;
+}
+
+.portfolio-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.portfolio-links a {
+  display: inline-block;
+  padding: 2px 7px;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  color: var(--text);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.portfolio-links a:hover {
+  background: var(--soft);
+}
+
 .experience-page {
   padding-block: 58px 60px;
 }
@@ -338,6 +499,10 @@ h1 {
     padding-block: 38px 60px;
   }
 
+  .projects-page {
+    padding-block: 38px 60px;
+  }
+
   .experience-intro {
     margin-bottom: 15px;
   }
@@ -354,5 +519,13 @@ h1 {
 
   .experience-logo {
     width: min(135px, 100%);
+  }
+}
+
+@media (max-width: 480px) {
+  .portfolio-project {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 16px 0;
   }
 }
